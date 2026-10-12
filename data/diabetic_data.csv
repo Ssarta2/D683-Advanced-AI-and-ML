@@ -1,0 +1,11 @@
+Encounter_ID,Patient_ID,Race,Gender,Age,Weight,Payer_Code,Medical_Specialty,Time_In_Hospital,Num_Lab_Procedures,Num_Procedures,Num_Medications,Number_Outpatient,Number_Emergency,Number_Inpatient,Number_Diagnoses,Change,DiabetesMed,Readmitted
+2278392,8222157,Caucasian,Female,[0-10),?,?,,1,41,0,1,0,0,0,1,No,No,NO
+149190,55629189,Caucasian,Female,[10-20),?,?,Internal_Medicine,3,59,0,18,0,0,0,9,Ch,Yes,<30
+64410,86047875,AfricanAmerican,Female,[20-30),?,?,Family_Practice,2,11,5,13,2,0,1,6,No,Yes,NO
+500364,82442376,Caucasian,Male,[30-40),?,?,?,2,44,1,16,0,0,0,7,Ch,Yes,>30
+16680,42519267,Caucasian,Male,[40-50),?,?,?,1,51,0,8,0,0,0,5,Ch,Yes,NO
+35754,82637451,Caucasian,Male,[50-60),?,?,?,3,31,6,16,0,0,0,9,No,Yes,>30
+55842,84259809,Caucasian,Female,[60-70),?,?,Internal_Medicine,4,70,1,21,0,0,0,7,Ch,Yes,NO
+115198,114882984,Caucasian,Male,[70-80),?,?,?,5,73,0,12,0,0,0,8,No,Yes,>30
+28236,48330783,Caucasian,Female,[80-90),?,?,?,13,68,2,28,0,0,0,8,Ch,Yes,NO
+12542,94252541,Caucasian,Female,[90-100),?,?,?,12,33,3,18,0,0,1,9,Ch,Yes,<30
